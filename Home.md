@@ -1,7 +1,4 @@
-# Welcome to the vibeqV2 wiki!
-
 # Guía de Nomenclatura de Ramas y Commits
-
 
 ## Nomenclatura de Ramas:
 
